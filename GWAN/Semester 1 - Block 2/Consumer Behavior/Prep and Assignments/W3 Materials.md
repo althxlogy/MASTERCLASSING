@@ -56,3 +56,6 @@ General Social Influence
 	- Brand communities: people connected through sharing beliefs and  traits via a brand
 	- Tribes: connected to a LEADER and  they normally share a general idea or value
 	- Influenced/influencable when: there's strong visible usage, when a product is highly relevant to a group, people are not that confident about a pruchase but people are strongly commited to the group and if the product is a non-necessary item
+
+# Impact on Consumer Food Choice (McFerran et al.)
+- 
