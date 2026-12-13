@@ -15,4 +15,8 @@
 	- when products are consistent with your values you may feel motivated
 	- can be rooted in basic needs and minimizing pain/maxxing pleasure | OR |  a desired object, hobby, goal, etc
 	- Needs that consumers experience = Maslow's hierarchy of needs
+	- ![[Pasted image 20261213162704.png]]
+	- Social needs are related to others (externally) - REQUIRES other people
+	- personal - self explanatory
+	- functional - finding solutions to problems - utilitarian products and necessity commodities
   
