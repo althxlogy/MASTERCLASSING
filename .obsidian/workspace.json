@@ -6,7 +6,6 @@
       {
         "id": "dfaff23dd6c5e9b2",
         "type": "tabs",
-        "dimension": 57.153231663035584,
         "children": [
           {
             "id": "9f1118e79183e501",
@@ -14,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "GWAN/Semester 1 - Block 2/Consumer Behavior/Prep and Assignments/W4 Materials - Consumer (ir)rationality.md",
+                "file": "GWAN/Semester 1 - Block 2/Consumer Behavior/Prep and Assignments/W5 Materials -  Consumers and Marketing for a better worldee.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "W4 Materials - Consumer (ir)rationality"
+              "title": "W5 Materials -  Consumers and Marketing for a better worldee"
             }
           },
           {
@@ -28,10 +27,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "GWAN/Semester 1 - Block 2/DMA/Lecture Slides/DMA_2627_Lecture_Week4_.pdf"
+                "file": "GWAN/Semester 1 - Block 2/DMA/Lecture Slides/DMA_2627_Lecture_Week3_.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "DMA_2627_Lecture_Week4_"
+              "title": "DMA_2627_Lecture_Week3_"
             }
           },
           {
@@ -44,28 +43,6 @@
               },
               "icon": "lucide-file-text",
               "title": "DMA_Exam Tips and Recap"
-            }
-          }
-        ],
-        "currentTab": 1
-      },
-      {
-        "id": "e104527ab0ad3efe",
-        "type": "tabs",
-        "dimension": 42.846768336964416,
-        "children": [
-          {
-            "id": "e488100cdcb35150",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "GWAN/Semester 1 - Block 2/DMA/Notes per Week/W4.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "W4"
             }
           }
         ]
@@ -148,7 +125,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 324.3571434020996,
+    "width": 200,
     "collapsed": true
   },
   "right": {
@@ -266,18 +243,20 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "25288f673dca96e0",
+  "active": "9f1118e79183e501",
   "lastOpenFiles": [
+    "Pasted image 20261213154341.png",
+    "GWAN/Semester 1 - Block 2/DMA/Lecture Slides/DMA_2627_Lecture_Week3_.pdf",
     "GWAN/Semester 1 - Block 2/DMA/Notes per Week/W4.md",
+    "GWAN/Semester 1 - Block 2/DMA/Lecture Slides/DMA_2627_Lecture_Week3_AddOn_Slides_GENAI.pdf",
     "GWAN/Semester 1 - Block 2/DMA/Lecture Slides/DMA_2627_Lecture_Week4_.pdf",
+    "GWAN/Semester 1 - Block 2/Consumer Behavior/Prep and Assignments/W5 Materials -  Consumers and Marketing for a better worldee.md",
+    "GWAN/Semester 1 - Block 2/Consumer Behavior/Prep and Assignments/W4 Materials - Consumer (ir)rationality.md",
     "Pasted image 20261212202902.png",
     "GWAN/Semester 1 - Block 2/DMA/Notes per Week/W3.md",
-    "GWAN/Semester 1 - Block 2/DMA/Lecture Slides/DMA_2627_Lecture_Week3_AddOn_Slides_GENAI.pdf",
-    "GWAN/Semester 1 - Block 2/DMA/Lecture Slides/DMA_2627_Lecture_Week3_.pdf",
     "GWAN/Semester 1 - Block 2/DMA/Notes per Week/W2 -T2.md",
     "GWAN/Semester 1 - Block 2/DMA/Lecture Slides/DMA_2627_Lecture_Week2_.pdf",
     "GWAN/Semester 1 - Block 2/DMA/Lecture Slides/DMA_Exam Tips and Recap.pdf",
-    "GWAN/Semester 1 - Block 2/Consumer Behavior/Prep and Assignments/W4 Materials - Consumer (ir)rationality.md",
     "GWAN/Semester 1 - Block 2/DMA/Lecture Slides/DMA_2627_Tutorial_Week2_Part1_.pdf",
     "GWAN/Semester 1 - Block 2/DMA/Assignments/Sample_Exam_Digital_Marketing_Analytics_2026_2027.pdf",
     "Pasted image 20261210144844.png",
@@ -306,7 +285,6 @@
     "GWAN/Semester 1 - Block 1/Theories of Marketing/Lectures/W5 L2.md",
     "GWAN/Semester 1 - Block 1/Theories of Marketing/LM Summaries/W2 - Laughlin (2014) - Holistic Customer Insight as an Engine of Growth.md",
     "GWAN/Semester 1 - Block 1/Theories of Marketing/Prep and Assignments/W1 Materials.md",
-    "GWAN/Semester 1 - Block 1/Ethics of Future and Business/Lectures/W5 T1.md",
-    "GWAN/Semester 1 - Block 1/Theories of Marketing/LM Summaries/W5 Hsieh (2005) - Maintaining Committed Online Customers Across Search, Experience, and Credence Goods and Services.md"
+    "GWAN/Semester 1 - Block 1/Ethics of Future and Business/Lectures/W5 T1.md"
   ]
 }
