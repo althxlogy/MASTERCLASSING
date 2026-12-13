@@ -29,4 +29,24 @@
 		- it can also hurt performance because there are no specific goalposts | there is no feedback process
 		- can reduce consistency
 - Feedback process
-  
+- People increase effort as they get closer to their goal
+	- The illusion of progress also helps people approach their goals better
+- Self-control vs instant gratification
+	- marshmallow experiment - kids with better self control were more likely to get higher SAT scores, not do drugs, and not be obese
+	- present-bias: if we are asked to make a choice immediately vs a short term from now we are all most likely to choose now, but if we move both choices to a a future tense we are more likely to choose the "better" option that takes longer within the context of the question
+- failing at self control : behavior deficit | 
+- When there is a utilitarian purchase option and a hedonic one it's hard to justify the hedonic one, so we often go for the utilitarian choice, BUT when there is only a hedonic option we go for this one because there is no need to justify
+
+CONFUSED>>?
+![[Pasted image 20261213190715.png]]
+
+
+
+# Changing behavior for the better
+
+![[Pasted image 20261213191105.png]]
+
+- bundling the cost: instead of viewing an impulsive behavior in isolation, bundle it with other impulsive acts > becomes more difficult to justify
+- Reward Substitution: to change others perception of you
+- precommitment: connecting bad habits to direct negative outcomes, so there is more motivation to not do them
+- 
