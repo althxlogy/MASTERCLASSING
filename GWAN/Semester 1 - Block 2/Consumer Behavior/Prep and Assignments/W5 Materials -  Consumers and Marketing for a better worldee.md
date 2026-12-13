@@ -19,4 +19,14 @@
 	- Social needs are related to others (externally) - REQUIRES other people
 	- personal - self explanatory
 	- functional - finding solutions to problems - utilitarian products and necessity commodities
+	- symbolic - self explanatory
+	- hedonic - sensory pleasure
+	- Needs are dynamic
+
+# Goals
+- Goals:  cognitive representtion of a desired state - how we want things to turn out | they can be clear/concrete or abstract ideas | motivation drives these goals
+	- non specififc goals seem more attainable and are less likely to feel like you're failing since there is no clearly stated end to the goal
+		- it can also hurt performance because there are no specific goalposts | there is no feedback process
+		- can reduce consistency
+- Feedback process
   
