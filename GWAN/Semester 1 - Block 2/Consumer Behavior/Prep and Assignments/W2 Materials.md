@@ -1,4 +1,4 @@
-# Knowledge Clips 1-5
+# Knowledge Clips
 - hot vs cool systems of thinking
 	- Cool thinking systems are cognitive and include memory and elaborations. thought processes that are not highly effected by emotions | slower, more complex
 	- Hot systems congnitions are relevant in high emotional contexts and are faster/reflexive
@@ -9,6 +9,8 @@
 	- Probability: certain vs uncertain
 	- Legitimacy: positive vs negative outcome deserved
 	- causal agency: other person vs self
+	- anger is a high certainty emotion that comes from another person
+	- fear is a low certainty emotion driven by situational agency
 
 Clip 2
 - What is affect and how does it influence a consumer's emotional response
@@ -43,3 +45,7 @@ Clip 3
 	- moderate levels are crucial to motivate or engage with someone
 	- high arousal reduces processing capacity for cognitice tasks
 - Higher arousal makes people more likely to share something -> media or news is more likely to become viral
+
+
+- peak end rule: people will generally evaluate affective experiences with the peak emotional moment and the final emotional moment
+- charity ads that show sadness increase viewer sympathy  and increase monetary donation amounts
