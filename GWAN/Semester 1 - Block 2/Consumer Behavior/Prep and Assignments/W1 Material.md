@@ -1,0 +1,13 @@
+- Accomodation happens when something shares SOME characteristics of an existing category, and the person must adjust their perspective to fit them together
+- Rumination
+- Assimilation: When something fits an existing category because all characteristics fit
+- Contrast:   stimulus types do not fit in any categories and are rejected from sorting process
+- Touch unconciously drives tip $ up, but does not change the customer's evaluation of the service quality
+- Memory types
+	- Semantic | general knowledge about things that happened or concepts but not tied to specific past experiences - not sure about the semantics
+	- Episodic | autobiographical knowledge about yourself and past experiences - you da movie IS
+	- Echoic | RAM storage in a computer
+	- Sensory | raw sensory input before higher level processing
+- Shelve searching terminologies
+	- saccades : when your eye is rapidly moving but not extracting too much info
+	- Fixations: the opposite^ eye is stable as information is extracted
