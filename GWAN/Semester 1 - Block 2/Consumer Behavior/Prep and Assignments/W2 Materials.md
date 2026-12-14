@@ -45,7 +45,10 @@ Clip 3
 	- moderate levels are crucial to motivate or engage with someone
 	- high arousal reduces processing capacity for cognitice tasks
 - Higher arousal makes people more likely to share something -> media or news is more likely to become viral
+- social transmission is driven by pysiological activation > high arousal emotions activate mroe regardless of valence
+	- e.g.Sadness is a deactivating low arousal emotion
 
 
 - peak end rule: people will generally evaluate affective experiences with the peak emotional moment and the final emotional moment
 - charity ads that show sadness increase viewer sympathy  and increase monetary donation amounts
+- hedonic product motives enhance positive ad evoked feelings on brand attitude
